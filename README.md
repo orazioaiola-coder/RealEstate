@@ -1,2 +1,0 @@
-# RealEstate
-Gestione Patrimonio immobiliare
